@@ -1,0 +1,6 @@
+Comando para rodar o node e remover as pendencias de solicitaçoes:
+
+node unfollow.js
+
+
+
